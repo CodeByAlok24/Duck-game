@@ -13,15 +13,18 @@ A retro-style **Duck Hunt** clone built from scratch with **Python** and **Pygam
 
 ### 🎯 Gameplay — Hunt the Ducks!
 
-![Gameplay](screenshots/gameplay.png)
+<img width="985" height="736" alt="Screenshot 2026-02-10 021856" src="https://github.com/user-attachments/assets/3f8dd826-d89a-4bdf-b3ae-8df04bbcefc8" />
+
 
 ### 🏆 Victory — All 10 Ducks Down!
 
-![Victory Screen](screenshots/victory.png)
+<img width="985" height="728" alt="Screenshot 2026-02-10 022122" src="https://github.com/user-attachments/assets/c336c804-d3c4-4667-903d-236d0eb66ed2" />
+
 
 ### 💀 Game Over — The Duck Got You!
 
-![Game Over Screen](screenshots/gameover.png)
+<img width="986" height="730" alt="Screenshot 2026-02-10 022138" src="https://github.com/user-attachments/assets/f3f9c360-56c6-4318-afd7-e5879997fe0d" />
+
 
 ---
 
@@ -237,12 +240,6 @@ Want to make it your own? Here are some easy tweaks:
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
